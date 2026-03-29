@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ & Resource Gemini - Google Gemini</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo"><img src="assets/images/logo.svg" alt="Gemini Logo"></div>
+            <ul>
+                <li><a href="index.html#hero">Home</a></li>
+                <li><a href="features.html">Fitur Unggulan</a></li>
+                <li><a href="users.html">Target Pengguna</a></li>
+                <li><a href="technology.html">Cara Kerja</a></li>
+                <li><a href="usecases.html">Use Cases</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="about.html">Tentang</a></li>
+            </ul>
+            <div class="cta-nav">
+                <a href="#" class="btn primary">Coba Gemini</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section for FAQ Page -->
+    <section id="faq-hero">
+        <div class="container">
+            <h1>Pertanyaan yang Sering Diajukan (FAQ)</h1>
+            <p>Temukan jawaban atas pertanyaan Anda tentang Gemini.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq-content">
+        <div class="container">
+            <div class="faq-categories">
+                <!-- Category Navigation (optional, can be handled by JS) -->
+                <button class="faq-category active" data-category="general">Umum</button>
+                <button class="faq-category" data-category="technical">Teknis</button>
+                <button class="faq-category" data-category="privacy">Privasi & Keamanan</button>
+                <button class="faq-category" data-category="access">Akses & Harga</button>
+            </div>
+            
+            <div class="accordion">
+                <!-- FAQ Item 1: Umum -->
+                <div class="faq-item" data-category="general">
+                    <button class="faq-question">
+                        Apa itu Google Gemini?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Gemini adalah model AI generatif paling canggih dari Google, dirancang untuk penalaran multimodal dan dapat beroperasi melintasi berbagai jenis informasi.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2: Umum -->
+                <div class="faq-item" data-category="general">
+                    <button class="faq-question">
+                        Siapa saja yang bisa menggunakan Gemini?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Gemini dirancang untuk berbagai pengguna, mulai dari pelajar, developer, content creator, profesional bisnis, peneliti, hingga pengguna umum.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3: Teknis -->
+                <div class="faq-item" data-category="technical">
+                    <button class="faq-question">
+                        Bagaimana cara kerja Gemini?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Gemini menggunakan arsitektur transformer canggih yang dilatih pada dataset multimodal skala besar untuk memproses input dan menghasilkan output yang relevan.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4: Teknis -->
+                <div class="faq-item" data-category="technical">
+                    <button class="faq-question">
+                        Apa itu multimodalitas pada Gemini?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Multimodalitas berarti Gemini dapat memahami dan memproses berbagai jenis data secara bersamaan, seperti teks, gambar, audio, video, dan kode.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5: Privasi & Keamanan -->
+                <div class="faq-item" data-category="privacy">
+                    <button class="faq-question">
+                        Bagaimana Google menangani privasi data saya?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Google berkomitmen pada privasi dan keamanan data pengguna. Kebijakan privasi Google berlaku untuk penggunaan Gemini.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6: Akses & Harga -->
+                <div class="faq-item" data-category="access">
+                    <button class="faq-question">
+                        Apakah Gemini gratis?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Beberapa versi Gemini tersedia gratis (misalnya Gemini Nano di perangkat), sementara versi yang lebih canggih seperti Gemini Pro dan Ultra mungkin memerlukan langganan atau berbayar melalui API.</p>
+                    </div>
+                </div>
+                
+                <!-- Add more FAQ items (total 12+) across categories -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Learn More Section -->
+    <section id="learn-more" class="dark-section">
+        <div class="container">
+            <h2>Pelajari Lebih Lanjut</h2>
+            <div class="resource-cards">
+                <a href="#" class="resource-card">
+                    <img src="assets/images/icons/icon-docs.svg" alt="Dokumentasi">
+                    <h3>Dokumentasi Resmi</h3>
+                    <p>Panduan lengkap tentang API dan fitur Gemini.</p>
+                </a>
+                <a href="#" class="resource-card">
+                    <img src="assets/images/icons/icon-ai-studio.svg" alt="Google AI Studio">
+                    <h3>Google AI Studio</h3>
+                    <p>Platform untuk bereksperimen dengan model Gemini.</p>
+                </a>
+                <a href="#" class="resource-card">
+                    <img src="assets/images/icons/icon-deepmind.svg" alt="DeepMind Blog">
+                    <h3>Blog Google DeepMind</h3>
+                    <p>Berita terbaru dan riset mendalam tentang AI.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter/Update Form -->
+    <section id="newsletter">
+        <div class="container">
+            <h2>Tetap Update</h2>
+            <p>Daftar untuk mendapatkan berita terbaru dan pembaruan Gemini langsung ke email Anda.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Masukkan email Anda" required>
+                <button type="submit" class="btn primary">Berlangganan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Google. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/page-transitions.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* css/animations.css */
+
+/* General fade-in for elements on scroll */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Placeholder for particle effects */
+.hero-background.particles {
+    /* Styles for particle background, often handled by JS libraries */
+    /* Example: background-image: url('path/to/particle-effect.gif'); */
+}
+
+/* Placeholder for aurora gradient effect */
+.hero-background.aurora {
+    /* Styles for aurora, potentially using CSS gradients or animated GIFs */
+    /* background: url('assets/images/aurora-gradient.gif') center center/cover no-repeat; */
+}
+
+/* Parallax effect for sections (example) */
+section[data-parallax] {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Page transition effect (basic fade) - triggered by JS in page-transitions.js */
+body.page-transitioning {
+    opacity: 0;
+    transition: opacity 0.5s ease-out;
+}
+
+/* Placeholder for CSS-generated icons */
+.gemini-logo-placeholder, .gemini-icon-placeholder, .icon-placeholder, .persona-avatar, .tile-visual, .integration-placeholder, .visual-diagram, .model-scale-infographic, .principles-grid .principle-card > * {
+    /* Styles for these placeholders will be in style.css */
+}
